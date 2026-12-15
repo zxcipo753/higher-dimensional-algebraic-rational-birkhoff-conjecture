@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Please cite the preprint using the author and title information below."
+type: software
+title: "The Higher-Dimensional Algebraic and Rational Birkhoff Conjecture in Constant-Curvature Spaces"
+version: "1.0.0"
+date-released: "2026-12-15"
+authors:
+  - family-names: Peng
+    given-names: Qian
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+repository-code: "https://github.com/zxcipo753/higher-dimensional-algebraic-rational-birkhoff-conjecture"
+license: CC-BY-4.0
+keywords:
+  - Birkhoff billiards
+  - rational integrability
+  - polynomial first integrals
+  - constant curvature
+  - projective quadrics
+  - symplectic geometry
+preferred-citation:
+  type: unpublished
+  title: "The Higher-Dimensional Algebraic and Rational Birkhoff Conjecture in Constant-Curvature Spaces"
+  authors:
+    - family-names: Peng
+      given-names: Qian
+      email: qianpeng@student.unimelb.edu.au
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+    - family-names: Wu
+      given-names: Peiwei
+      orcid: "https://orcid.org/0009-0008-3096-1669"
+  year: 2026
+  month: 12
+  url: "https://github.com/zxcipo753/higher-dimensional-algebraic-rational-birkhoff-conjecture"
