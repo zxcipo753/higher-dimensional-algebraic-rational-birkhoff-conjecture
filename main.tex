@@ -60,17 +60,18 @@ Let a connected \(C^2\) hypersurface in Euclidean, hyperbolic or spherical
 space of dimension \(d\ge3\) reflect geodesics while preserving \(d-1\)
 independent commuting rational first integrals. We prove that it is part
 of a hyperplane or of one irreducible projective quadric. In particular,
-compact connected tables in Euclidean and hyperbolic space have ellipsoidal
-boundary. Rational dependence on velocity suffices, with no prescribed
-bound on the degrees. The proof relates the rank of the integral map
-at tangent geodesics to the order of contact of a line with the mirror.
+a compact connected \(C^2\) billiard boundary in Euclidean or hyperbolic
+space is an ellipsoid. For velocity-rational integrals we require
+one-sided billiard neighborhoods on a dense union of reflecting patches
+and impose no uniform degree bound. The proof relates the rank of the
+integral map at tangent geodesics to the order of contact with the mirror.
 At an ordinary complex flex, reflection imposes incompatible conditions
 on the leading polynomial in the slope and intercept. At rank one we
 use pairs of tangencies and, for cones and cylinders with planar dual,
 the two-dimensional polynomial billiard theorem. We also give a direct
-formal proof for smooth patches of curvature rank at least two and
-construct strictly convex quartics showing the sharpness of the integral
-count and the role of involution.
+proof by formal power series for smooth patches of curvature rank at
+least two. Strictly convex examples on quartics show the sharpness of
+the integral count and the role of involution.
 \end{abstract}
 
 \section{The rigidity problem}\label{sec:intro}
@@ -98,7 +99,7 @@ models, taking the inverse image under the antipodal covering in the
 spherical case. A quadric means the regular locus in this model of the
 zero set of a real homogeneous quadratic form. Irreducibility is over
 \(\C\). In particular a cone may occur locally away from its vertex.
-A mirror is a hypersurface without boundary, or the relative interior
+A mirror \(M\) is a hypersurface without boundary, or the relative interior
 of a face. The reflection law at \(p\) is
 \[
         v\longmapsto R_pv=v-2\pair{v}{n_p}n_p
@@ -109,29 +110,43 @@ with the convention \(\II(u,w)=-\pair{D_u n}{w}\).
 The space of oriented unit-speed geodesics carries the symplectic form
 obtained by reducing the unit tangent bundle by the free flow.
 We write \(\G(\C)\) for its algebraic complexification, defined in
-Section~\ref{sec:model}. An integral is constant on each free flight
-and has the same value on incoming and outgoing rays at a transverse
-collision. The following conventions specify the domains.
+Section~\ref{sec:model}. We distinguish invariance under free flight
+from the comparison across a transverse collision.
 \begin{enumerate}[label=\textup{(\Roman*)}]
 \item A geodesic-space integral is a rational function on \(\G(\C)\).
-Reflection invariance is an identity on the pencil of rays through
-the point of impact wherever both sides are defined.
-\item On a connected open set \(\Omega\) on one side of the mirror,
-a velocity-rational integral is continuous on a dense open subset
+We require the reflection identity on the pencil of rays at every
+point of \(M\) wherever both sides are defined.
+\item On a nonempty connected open set \(\Omega\subset\X\), a velocity-rational
+free-flow invariant \(F\) is continuous on a dense open subset
 \(\mathcal W\subset S\Omega\). On each fiber its values agree with one
 rational function of the unit velocity. Degrees may depend on the base
-point. Invariance compares any two points of the domain on the same
-flight segment in \(\Omega\), also across a reflection for two successive
-segments. No values at poles are required.
-\item A polynomial integral is polynomial in velocity with continuous
-coefficients, restricted to unit speed. The restriction removes the
-trivial integral given by the energy.
+point. Any two frames in \(\mathcal W\) on the same oriented flight
+segment have equal values if the entire base segment lies in \(\Omega\).
+Intermediate frames may be missing from \(\mathcal W\).
+\item A polynomial integral is the special case of \textup{(II)} with
+\(\mathcal W=S\Omega\) and polynomial dependence on velocity with
+continuous coefficients, restricted to unit speed. The restriction
+removes the trivial integral given by the energy.
 \end{enumerate}
-For germs in (II) and (III) one uses a one-sided neighborhood. Equalities
-of rational functions with continuous data mean equality on the common
-domain of evaluation, with the given continuous values at any removable
-real indeterminacies. In particular the free-flight condition in (II)
-compares endpoints even if the domain omits intermediate points.
+
+For \textup{(II)} and \textup{(III)}, let \(\varphi_t\) denote the free
+flow. An open patch \(U\) of \(M\) is an \emph{accessible reflecting
+patch} for the family if \(U\subset\partial\Omega\) and every point
+of \(U\) has a ball \(B\) satisfying both conditions below.
+First, \(M\cap B\) lies in \(U\) and separates \(B\) into two open
+sides, one of which, \(B^+\), lies entirely in \(\Omega\).
+Second, at every \(p\in M\cap B\), for every transverse incoming
+unit velocity \(v\) and all \(s,t>0\) for which the two base segments
+stay in \(B^+\) except at \(p\), we have
+\[
+ F\big(\varphi_{-s}(p,v)\big)=F\big(\varphi_t(p,R_pv)\big)
+\]
+for each member \(F\) of \textup{(II)} or \textup{(III)} whenever both
+displayed frames belong to its \(\mathcal W\). In particular the two
+short flight times vary independently.
+For a billiard germ one takes this full one-sided neighborhood.
+All comparisons use the given continuous values at removable real
+indeterminacies and require no values at poles.
 
 We call a family \(\Phi=(F_1,\ldots,F_m)\) \emph{complete} when
 \[
@@ -144,10 +159,14 @@ in algebraic line coordinates follows below. Complex values are allowed,
 with independence over \(\C\) and the complex bilinear bracket.
 
 \begin{theorem}[Algebraic and rational Birkhoff rigidity]\label{th:main}
-Let \(d\ge3\). If a connected \(C^2\) mirror \(M\subset\X\) admits
-a complete family of first integrals of classes \textup{(I)--(III)},
-then \(M\) is an open subset of a single totally geodesic hyperplane
-or of a single irreducible real projective quadric.
+Let \(d\ge3\) and let \(M\subset\X\) be a connected \(C^2\) mirror.
+Suppose \(M\) admits a complete family of integrals of classes
+\textup{(I)--(III)}. For members of \textup{(II)} or \textup{(III)}
+assume a common connected open set \(\Omega\) and a dense union in
+\(M\) of accessible reflecting patches for this same family.
+Then \(M\) is an open subset of a single
+totally geodesic hyperplane or of a single irreducible real projective
+quadric.
 \end{theorem}
 
 \begin{corollary}[Compact tables]\label{cor:compact}
@@ -160,9 +179,12 @@ ellipsoid.
 \end{corollary}
 
 \begin{corollary}[Piecewise smooth tables]\label{cor:faces}
-If the smooth faces of a piecewise \(C^2\) billiard in dimension
-\(d\ge3\) preserve a common complete family as above, each connected
-smooth face lies on a totally geodesic hyperplane or an irreducible quadric.
+Suppose the smooth faces of a piecewise \(C^2\) billiard in dimension
+\(d\ge3\) preserve a common complete family as in Theorem~\ref{th:main}.
+For \textup{(II)} and \textup{(III)} require accessible reflecting
+patches dense in the relative interior of each face. Each connected
+smooth face then lies on a totally geodesic hyperplane or an irreducible
+quadric.
 \end{corollary}
 
 No billiard classification theorem enters the proof when \(\rk\II\ge2\)
@@ -180,14 +202,17 @@ bivectors, taken modulo the Pl\"ucker relations. Its value at a unit
 geodesic is a polynomial in the velocity.
 
 \begin{theorem}[Descent and splitting]\label{th:descent}
-For \(d\ge2\) and each of the three metrics the following hold.
+Let \(d\ge2\) and fix any of the three metrics.
 \begin{enumerate}[label=\textup{(\Alph*)}]
-\item Every free-flow invariant as in \textup{(II)} comes from a unique
-element of \(\C(\G(\C))\). Polynomial dependence on the fibers gives
-a regular function on this affine variety. Reflection invariance passes
-to the descended function.
+\item On any connected open \(\Omega\), every free-flow invariant as
+in \textup{(II)} comes from a unique element of \(\C(\G(\C))\).
+Polynomial dependence on the fibers gives a regular function on this
+affine variety. These conclusions need no boundary hypothesis.
+For \textup{(II)} and \textup{(III)} the comparison across impacts
+gives the reflection identity on accessible reflecting patches and
+their closure in the \(C^2\) mirror.
 \item Let \(F\) be a rational integral on the oriented space. Its trace
-\(F+F\circ\rev\) and norm \(F(F\circ\rev)\) are rational integrals on
+\(T_F=F+F\circ\rev\) and norm \(N_F=F(F\circ\rev)\) are rational integrals on
 \(\B\). For any unoriented integral \(P/Q\) in reduced homogeneous
 Pl\"ucker form, \(P^2,Q^2\) are separate polynomial integrals.
 On a connected mirror with a nonflat point, \(P,Q\) themselves are
@@ -197,18 +222,17 @@ denominators of the trace and norm at a line implies regularity of
 \(F\) at both lifts.
 \end{enumerate}
 \end{theorem}
-The reduced pair is canonical up to simultaneous scalar multiplication.
-The trace and norm retain algebraic independence in the sense of
-transcendence degree. We keep the original commuting functions in
-symplectic arguments, since replacing them by arbitrary numerators
-can change their brackets.
+For a finite family let \(K=\C(F_i)\) and \(L=\C(T_{F_i},N_{F_i})\),
+pulling the traces and norms back to the unit cover. Since \(KL/L\) is finite,
+\(\operatorname{trdeg}_{\C}K\le\operatorname{trdeg}_{\C}L\), possibly
+strictly. We use the original Hamiltonians throughout, since taking
+numerators can change their brackets.
 
-For an irreducible algebraic hypersurface \(Y\subset\PP(V_\C)\)
-write \(T_Y\subset\B\) for the closure of the lines through smooth
-points of \(Y\) tangent there. We call this the \emph{tangent complex}.
-A constant value on it means a generic value along the divisor, on
-both lifts in the oriented formulation. Values in \(\PP^1\) include
-poles.
+The \emph{tangent complex} \(T_Y\subset\B\) of an irreducible algebraic
+hypersurface \(Y\subset\PP(V_\C)\) is the closure of the lines tangent
+at its smooth points. For nonlinear \(Y\), constancy on this divisor
+means a common generic value in \(\PP^1\), possibly a pole, on both
+lifts in the oriented case.
 
 \begin{theorem}[Tangent lines and complex flexes]\label{th:flex}
 Assume \(d\ge3\).
@@ -227,10 +251,11 @@ More precisely, in any affine projective graph \(y=f(x)\) the cubic
 
 \begin{theorem}[Sharpness]\label{th:sharp}
 In each \(\X\), \(d\ge3\), there are bounded strictly convex domains
-with smooth irreducible quartic boundary admitting \(d-2\) independent
-commuting polynomial integrals. Their linear angular momenta have
-functional rank \(2d-5\). For \(d\ge4\) this gives at least \(d-1\)
-independent linear integrals without involution.
+with smooth real boundary on an irreducible projective quartic.
+They admit \(d-2\) independent commuting polynomial integrals.
+Their linear angular momenta have functional rank \(2d-5\).
+For \(d\ge4\) this gives at least \(d-1\) independent linear integrals
+without involution.
 \end{theorem}
 
 \subsection{Relation to earlier work}
@@ -242,6 +267,14 @@ Sorrentino \cite{KS}, and the centrally symmetric theorem of Bialy and
 Mironov \cite{BM22}, concern geometric integrability. In that literature
 rational rotation numbers often specify which caustics are required.
 Here rationality refers throughout to functions of the ray.
+
+For the free geodesic flow on a space form, Kruglikov
+\cite[eq.~(1) and Theorem~4]{Krug} represents rational integrals of
+prescribed homogeneous bidegree in the momenta as quotients of Killing
+tensors. We start with continuous data on a dense open set of unit
+frames and allow the degrees to vary from fiber to fiber. Short chords
+give a single rational function of a ray. For an unoriented quotient
+we must then determine how reflection acts on the two reduced sections.
 
 Bolotin's work \cite{Bol90,Bol92} connected polynomial integrals with
 algebraicity of the boundary. Bialy and Mironov
@@ -452,6 +485,16 @@ hence on the product. This also explains why the initial degree
 bound on \(U'\) suffices.
 \end{proof}
 
+Joint rationality also follows from the coordinate-axis criterion of
+Koll\'ar, Kucharz and Kurdyka \cite[Corollary~5.2]{KKK}, applied to
+the real and imaginary parts. Indeed, fix one block. If the denominator
+of the quotient in the other block vanishes along a coordinate interval,
+translate the line by \(\epsilon\) in a generic transverse direction
+within that block. Write \(Q=\epsilon^r Q_r+O(\epsilon^{r+1})\) with
+\(Q_r\) nonzero as a polynomial along the line. In \(P=HQ\), continuity
+forces the lower coefficients of \(P\) to vanish and gives \(P_r=HQ_r\)
+on the interval. Any real singularities of this quotient are removable.
+
 \subsection{Eliminating the endpoints}
 Regard \(H\) as a rational function on the complex product of the
 point models. It is constant when both endpoints vary on their line
@@ -515,14 +558,44 @@ closed in \(\Omega\). Uniqueness follows from the open set of rays
 already obtained. This proves global descent even when a line meets
 \(\Omega\) in several intervals.
 
-At a transverse impact, varying the impact point, direction and a
-short positive flight time gives open frame coordinates on either
-side of the collision in phase space. Consequently the comparison
-may be made on a dense open set of impact data, by the same
-submersion argument. Equality extends wherever both rational values
-are regular, by continuity in the mirror point and direction. At
-each such point it extends rationally to the whole pencil. This
-proves the assertion concerning the boundary.
+Now fix a transverse impact in an accessible reflecting patch. The
+full open side supplies both short flights for an open set of nearby
+impact data \((p,v)\) and independent small times \(s,t>0\). The maps
+\[
+ (p,v,s,t)\longmapsto\varphi_{-s}(p,v),\qquad
+ (p,v,s,t)\longmapsto\varphi_t(p,R_pv)
+\]
+are submersions into \(S\Omega\). Indeed, after dropping the unused
+time, one recovers the impact by transverse intersection and undoes
+the reflection on the outgoing side. Thus both frames lie in
+\(\mathcal W\) and both rays are regular for \(\widetilde F\) on a
+dense open set of these parameters. There the comparison across the
+impact gives equality of the two ray values.
+
+Write \(\widetilde F=A/B=C/D\) in any two polynomial presentations
+on unit bivectors. For the incoming and outgoing rays \(\xi,\xi'\)
+this gives \(A(\xi)D(\xi')=B(\xi)C(\xi')\), an identity continuous
+in the impact data. It therefore holds throughout the open set.
+At each fixed \(p\) the incoming directions contain an open set of
+the real unit sphere, Zariski dense in its irreducible complexification.
+Thus the cleared identity holds on the entire pencil. In a local
+orthonormal frame it passes by continuity to every limit point of the
+patches in \(M\). At a pair of regular rays choose presentations with
+denominators nonzero at the respective rays. This gives equality even
+on pencils exceptional for a particular fraction.
+
+Mere inclusion \(M\subset\partial\Omega\) would not suffice. For
+example, in \(\R^d\) put \(t=y-\max(x_1,0)^3\), \(M=\{t=0\}\) and
+\[
+ \Omega=\{x_1<0,\ t>0\}\ \cup\
+          \bigcup_{j\ge1}\{4^{-j}<t<2\cdot4^{-j}\}.
+\]
+Every band meets the first set, so \(\Omega\) is connected and
+\(M\subset\partial\Omega\). No flight reaches \(M\) at \(x_1>0\),
+since its tail would lie in one band with \(t\to0\). All available
+impacts preserve the horizontal velocity components, which commute
+and are independent for \(v_d\ne0\). Yet \(M\) has both a flat open
+piece and a curved one. Its accessible patches are not dense.
 
 \subsection{Polynomial fibers}
 The polynomial assertion is related to the decomposition of Killing
@@ -694,10 +767,29 @@ bivectors gives a regular function, by the same monic equation after
 scaling. One may square this multiplier to remove signs.
 This completes Theorem~\ref{th:descent}.
 
-We will use two consequences. First, the field generated by a list
-of integrals is algebraic over the trace and norm field after adjoining
-that field. In particular each original function is locally determined
-up to finitely many choices. Second, if a nonzero rational integral
+For the fields \(K,L\) of Section~\ref{sec:intro}, \eqref{eq:monic} gives
+\([KL:L]\le 2^r\) for \(r\) functions. Thus
+\(\operatorname{trdeg}_{\C}K\le\operatorname{trdeg}_{\C}KL
+=\operatorname{trdeg}_{\C}L\).
+To see that strict inequality occurs, take a round ball in \(\R^3\)
+centered at the origin and let
+\(a,b,c\) be the three angular momenta \(L_{12},L_{13},L_{23}\).
+They range over an open set, since any small angular momentum vector
+can be realized by a perpendicular unit velocity and a suitable foot
+of the ray. Reflection preserves all three momenta since the velocity
+change is radial. The functions \(F_1=a+b^2\) and \(F_2=a^2+b^2+c^2\)
+commute because \(F_2\) is the rotation Casimir. Reversal negates all
+three momenta, so
+\[
+ (T_{F_1},N_{F_1},T_{F_2})=(2b^2,b^4-a^2,2F_2).
+\]
+Their Jacobian determinant in \(a,b,c\) is \(32abc\). The two original
+functions are generically independent, and the two transcendence
+degrees are respectively two and three.
+
+What we use is that on a connected set of regular rays with fixed
+finite traces and norms, each \(F_i\) is constant, since it takes
+values in a fixed finite set of roots. Also, if a nonzero rational integral
 vanishes at both lifts of a family of lines where it is regular,
 the reduced numerator of its norm vanishes there. Indeed the identity
 between numerator and denominator times the norm holds in the local
@@ -1018,6 +1110,16 @@ single-integral case above, the cubic vanishes on the asymptotic
 cone at all nonumbilic points of rank at least two.
 
 \subsection{Umbilics and integration}
+By \eqref{eq:sep}, vanishing of the cubic on the complex asymptotic
+cone says that every line with contact of order two has contact of
+order at least three. This is Fubini's hypersurface hypothesis
+\cite{Fub}. For complex analytic hypersurfaces with Gauss image of
+dimension at least two, the classical theorem already gives a quadric
+from this condition at a general point, as stated by Landsberg and
+Robles \cite[Theorem~1.1]{LR}. Here reflection supplies the condition.
+We complete the argument at umbilics and integrate the equation directly
+for smooth real graphs.
+
 Work on a connected graph patch with \(\rk B\ge2\), \(B_{ij}=f_{ij}\).
 As \(B(u,u)\) is square-free, vanishing on its complex zeros is
 equivalent to divisibility. Polarization gives
@@ -1145,6 +1247,9 @@ physical patch.
 
 \subsection{The obstruction at a bitangent}
 Use two arcs \(\alpha(s),\beta(t)\), possibly of the same curve.
+When complexifying them, restrict to neighborhoods where
+\(\alpha G\alpha\ne0\) and \(\beta G\beta\ne0\), so both reflections
+are defined. These inequalities hold on the original physical arcs.
 Suppose at a pair of parameters that the four covectors
 \(\alpha,\alpha',\beta,\beta'\) are independent and
 \begin{equation}\label{eq:bitcond}
@@ -1173,16 +1278,29 @@ parameters and line vary locally.
 \end{lemma}
 \begin{proof}
 We describe the local reflection at the first contact, keeping track
-of its effect on the second. Choose local analytic spanning columns
-\(P(L),Q(L)\) near the indicated columns. Solve
-\(\alpha(s)Q(L)=0\) for \(s=s(L)\) and then add a multiple of \(Q(L)\)
-to \(P(L)\) to arrange \(\alpha'(s)P(L)=0\). The local tangent
-discriminant is \(x=\alpha(s)P(L)\). At the bitangent its differential
-is \(\alpha\,\delta P\). The second construction with the roles reversed
-gives \(y\) with differential \(\beta\,\delta Q\). These are independent
-on \(\operatorname{Hom}(L,V_\C/L)\), so complete them to analytic
-coordinates \((x,y,z)\) on line space. The family in question is
-\(x=y=0\).
+of its effect on the second. Fix the scales of the two contact columns
+by two linear functionals, each equal to one on its respective column.
+Along the bitangent locus the actual contacts vary analytically, since
+\(\alpha'\) and \(\beta'\) give distinct simple cuts on the line.
+We extend these columns off the locus in a common gauge as follows.
+
+With any preliminary spanning columns near \(P,Q\), solve for \(s,t\)
+and the normalized columns \(P(L),Q(L)\) on the varying line by
+\[
+ \alpha(s)Q=0,\qquad \beta(t)P=0,\qquad
+ \alpha'(s)P=0,\qquad \beta'(t)Q=0 .
+\]
+At the bitangent the first two equations determine the parameter
+variations with coefficients \(\alpha'Q,\beta'P\), since both
+covectors annihilate the line. The last two then determine the
+variations of \(P,Q\) along the line with the same nonzero coefficients.
+The implicit function theorem gives analytic columns, equal to the
+chosen contact columns on the locus. In these scales put
+\(x=\alpha(s)P\), \(y=\beta(t)Q\). The differentials
+\(\alpha\,\delta P,\beta\,\delta Q\) are independent on
+\(\operatorname{Hom}(L,V_\C/L)\), so complete them to analytic
+coordinates \((x,y,z)\). The equations \(x=y=0\) describe exactly
+the nearby bitangents, by the four gauge equations.
 
 An intersection on the first envelope near \(P\) has the form
 \(P+uQ\), at parameter \(s+h\). The two equations for incidence give
@@ -1211,6 +1329,10 @@ The quadratic incidence formula and \eqref{eq:columnbit} give
 \end{equation}
 where, on \(x=y=0\), we have
 \(C(z)=-2(\alpha'Q)(\beta G\alpha)/(\alpha G\alpha)\ne0\).
+Indeed \(\dd y=\beta\,\delta Q\) kills the change of basis within
+the line. Independent rescalings in the two discriminants could
+multiply the displayed coefficient by a unit. Only its nonvanishing
+will matter.
 The homogeneous section, evaluated in a local trivialization, acquires
 at most a factor \(1+O(h)\), because at \(h=0\) reflection fixes both
 columns.
@@ -1581,8 +1703,14 @@ nondegenerate dual conic together with \(G|_E\) determines the pencil.
 
 \section{Reflection symmetries of a \texorpdfstring{\(C^2\)}{C2} mirror}\label{sec:branches}
 
-We now prove Theorem~\ref{th:main}. By Theorem~\ref{th:descent} we
-can use a fixed rational family \(\Phi\) on geodesic space throughout.
+We now prove Theorem~\ref{th:main}. In classes \textup{(II)} and
+\textup{(III)}, connectedness of \(\Omega\) gives a single rational
+family \(\Phi\) by Theorem~\ref{th:descent}\textup{(A)}. The comparisons
+on the dense union of accessible reflecting patches give its cleared
+reflection identities on every pencil along \(M\), including the
+limit points. In class \textup{(I)} these identities are assumed.
+Thus the same family is available throughout, with the original
+rank and brackets on the common open set of rays.
 The main issue is that the Gauss map is initially only \(C^1\).
 We first show that over a general point of the ambient space the
 integrals permit only finitely many reflecting hyperplanes.
@@ -1810,8 +1938,9 @@ all ordinary flags by the density just proved, and for all directions
 by polynomiality. In particular there is no assumption that the
 chosen leaf itself has a full-rank tangent ray.
 
-On rank-at-least-two patches \eqref{eq:slopeid} implies vanishing of
-the cubic on the complex asymptotic cone. This contact statement is
+On rank-at-least-two patches \eqref{eq:slopeid} gives Fubini's
+hypothesis, the vanishing of the cubic on the complex asymptotic cone.
+This contact statement is
 projectively invariant by \eqref{eq:sep}. Now
 Lemma~\ref{lem:integrate} applies in a fixed chart. Alternatively the
 leaf is analytic and the independent proof of
@@ -2105,10 +2234,12 @@ If both indices are positive on the quotient the surface is locally
 saddle-shaped. Otherwise the single coordinate of the exceptional
 sign never vanishes and each component is in an open hemisphere.
 This proves Corollary~\ref{cor:compact}, also under strict convexity.
-Applying the local theorem on each connected smooth face gives
-Corollary~\ref{cor:faces}.
+For \textup{(II)} and \textup{(III)}, the reflection identities on
+the accessible patches of a face extend to its whole interior by
+Theorem~\ref{th:descent}\textup{(A)}. Applying Theorem~\ref{th:main}
+there gives Corollary~\ref{cor:faces} without a reflection law at edges.
 
-\subsection{A strictly convex quartic in all dimensions}
+\subsection{Strictly convex domains with quartic boundaries}
 Write \(x=(x',z)\) in a centered projective chart with
 \(x'\in\R^{d-1}\). Fix \(0<\rho<1\) and take the component in this
 chart of
@@ -2121,7 +2252,13 @@ Thus the boundary is smooth, bounded and strictly convex, with
 definite second form even on the axis and the equator. Over
 \(\C(z)\) the homogenization in \(x'\) has rank \(d\ge3\), so this
 primitive polynomial is irreducible by Gauss's lemma. Its projective
-closure has degree four. In particular no open part is a quadric.
+closure, with homogenizing coordinate \(T\), is the irreducible quartic
+\[
+       (x'\cdot x'+z^2)T^2+z^4-\rho^2T^4=0 .
+\]
+All first partials vanish along \(T=z=0\). The smooth real boundary
+is the component chosen in the chart \(T=1\), also in the spherical
+model where we use a single open hemisphere. No open part is a quadric.
 
 Put \(n=d-1\). For \(1\le i<j\le n\) the rotations of the \(x'\)
 coordinates give
@@ -2173,24 +2310,41 @@ Corollary~\ref{cor:compact}.
 
 \section{Scope of the symbolic checks}\label{sec:checks}
 
-The program \texttt{verify/verify.py} contains thirteen suites of symbolic
-identities and exact numerical specializations. Suites 1, 6 and 8
-use triaxial quadrics and the Clifford torus to test reflection,
-brackets and tangent or asymptotic calculations. Suites 2 and 10
-check the flex expansion and cusp factorization, including moving
-centers in the three metrics and a hyperbolic four-dimensional
-example. Suites 3, 11 and 12 test the caustic slopes, the graph
-equation, umbilic determinants and curvature ranks. Suite 4 checks
-examples of dual-curve, frame and upper half-space calculations.
-Suites 5 and 7 test rotational examples and ranks, suite 9 tests
-coprimality and signs on a pencil, and suite 13 tests curved chords
-and Pl\"ucker contractions.
+The thirteen suites in \texttt{verify/verify.py} use Python and SymPy
+to check selected identities and exact examples. Explicit tests remain
+active under Python optimization. The proofs are independent of these
+computations.
 
-These are checks of formulas and selected examples. For instance,
-the rotational tests include the profile \(|x'|^4+z^4=1\), whereas
-\eqref{eq:quartic} ensures positive curvature everywhere. Neither
-the all-dimensional arguments nor the continuation, critical-value
-and gluing arguments depend on a computation.
+Suite 1 checks brackets, reflection and tangent vanishing for a flat
+ellipsoid, and the Gram coefficient and brackets for two curved
+quadrics. For each curved quadric it tests reflection and tangency on
+one pencil. Suites 6 and 8 evaluate the kernel vectors and rank drop
+at particular asymptotic flags on three quadrics and the Clifford
+torus. Suite 9 reuses the Euclidean pencil of Suite 6 to check a gcd
+and two reflection signs. It also checks divisibility of the odd part
+of a quadratic by the normal variable.
+
+Suite 2 expands a fixed-center flex and factors the cusp polynomial.
+Its auxiliary substitutions do not prove the positive-weight
+contradiction. Suite 10 checks the recentered slope and intercept
+through orders two and three at specified centers in \(\R^3,\SSp^3,
+\HH^3,\HH^4\). For both hyperbolic centers it checks timelikeness
+using the inverse of the given form on covectors.
+Suite 3 checks a caustic slope expansion, the three-variable
+compatibility system at ranks two and three, and selected derivatives
+of a quadric graph. Suite 11 checks an umbilic determinant and a
+cancellation assuming \eqref{eq:pick}. Suite 12 evaluates
+\eqref{eq:rank} at three points in \(\PP^4\).
+
+Suite 4 includes curve, upper half-space and frame calculations.
+The two-fold obstruction of Lemma~\ref{lem:twofold} is proved in
+Section~\ref{sec:bits}. Suite 5 uses the profile \(|x'|^4+z^4=1\)
+for rotational tangency and checks flat brackets and ambient Jacobian
+ranks for \(d=3,4,5\). Suite 7 uses the profile of \eqref{eq:quartic}
+with right side \(3\) at two complex flexes in Euclidean space. Suite 13 checks
+stereographic and chord identities, wedge signs and two projective
+hyperplane cuts on sample curved chords. The four-sign average and
+the rational descent argument are given in Section~\ref{sec:descent}.
 
 \section*{Author contributions and use of AI}
 Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. An AI assistant (Antigravity) contributed to proof exploration, verification scripting, and manuscript drafting.
@@ -2250,6 +2404,12 @@ P. S. Casas and R. Ram\'irez-Ros, Classification of symmetric periodic
 trajectories in ellipsoidal billiards, \emph{Chaos} \textbf{22} (2012),
 no.~2, 026110. \doi{10.1063/1.4706003}.
 
+\bibitem{Fub}
+G. Fubini, \href{https://operedigitali.lincei.it/rendicontiFMN/rol/pdf/S5V27T2A1918P99_106.pdf}{Studi
+relativi all'elemento lineare proiettivo di una ipersuperficie},
+\emph{Rend. R. Accad. Lincei} (5) \textbf{27} (1918), second semester,
+99--106.
+
 \bibitem{Gcomm}
 A. Glutsyuk, On commuting billiards in higher-dimensional spaces of
 constant curvature, \emph{Pacific J. Math.} \textbf{305} (2020),
@@ -2274,14 +2434,29 @@ V. Kaloshin and A. Sorrentino, On the local Birkhoff conjecture for
 convex billiards, \emph{Ann. of Math.} (2) \textbf{188} (2018),
 no.~1, 315--380. \doi{10.4007/annals.2018.188.1.6}.
 
+\bibitem{KKK}
+J. Koll\'ar, W. Kucharz and K. Kurdyka, Curve-rational functions,
+\emph{Math. Ann.} \textbf{370} (2018), nos.~1--2, 39--69.
+\doi{10.1007/s00208-016-1513-z}.
+
+\bibitem{Krug}
+B. Kruglikov, Rational first integrals and relative Killing tensors,
+\emph{J. Geom. Phys.} \textbf{225} (2026), 105819.
+\doi{10.1016/j.geomphys.2026.105819}.
+
+\bibitem{LR}
+J. M. Landsberg and C. Robles, Fubini's theorem in codimension two,
+\emph{J. Reine Angew. Math.} \textbf{631} (2009), 221--235.
+\doi{10.1515/crelle.2009.047}.
+
 \bibitem{MY}
 A. E. Mironov and S. Yin, Birkhoff billiards inside cones,
 \emph{Adv. Math.} \textbf{501} (2026), 111101.
 \doi{10.1016/j.aim.2026.111101}.
 
 \bibitem{Por}
-H. Poritsky, The billiard ball problem on a table with a convex
-boundary---an illustrative dynamical problem, \emph{Ann. of Math.}
+H. Poritsky, The Billard Ball Problem on a Table With a Convex
+Boundary---An Illustrative Dynamical Problem, \emph{Ann. of Math.}
 (2) \textbf{51} (1950), no.~2, 446--470. \doi{10.2307/1969334}.
 
 \bibitem{Tab}
